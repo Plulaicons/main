@@ -1,0 +1,522 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Real Estate AI Automation and WhatsApp AI | PlulAI</title>
+<meta name="description" content="AI lead response, AI audits and CRM automation for real estate agencies, property managers and developers. Qualify enquiries and book more viewings.">
+<link rel="canonical" href="https://www.plulaiconsulting.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Real Estate AI Automation and WhatsApp AI | PlulAI">
+<meta property="og:description" content="AI lead response, AI audits and CRM automation for real estate agencies, property managers and developers. Qualify enquiries and book more viewings.">
+<meta property="og:url" content="https://www.plulaiconsulting.com/"><meta property="og:site_name" content="PlulAI Consulting">
+<meta property="og:image" content="https://www.plulaiconsulting.com/og-image.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" type="image/png" href="logos/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400..700&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--p:#5135DB;--l:#8B6BFF;--ink:#15162B;--bg:#F8F7FC;--glass:rgba(255,255,255,.55);--edge:rgba(255,255,255,.9);--mut:#5d5e78;--acc:#5135DB}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--ink:#F3F1FF;--bg:#111225;--glass:rgba(255,255,255,.07);--edge:rgba(255,255,255,.18);--mut:#b4b3cc;--acc:#b3a0ff}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{font:17px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--ink);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:-20%;z-index:-1;background:radial-gradient(35% 30% at 20% 20%,#8B6BFF44,transparent),radial-gradient(30% 35% at 85% 35%,#4f8dff38,transparent),radial-gradient(40% 30% at 50% 90%,#5135DB2b,transparent);animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translate(4%,-5%) scale(1.08)}}
+a{color:inherit;text-decoration:none}
+a:focus-visible,summary:focus-visible{outline:3px solid var(--l);outline-offset:3px}
+section{max-width:1120px;margin:auto;padding:90px 22px}
+h1,h2,h3{line-height:1.15;letter-spacing:-.025em;font-weight:700;text-wrap:balance}p,li{text-wrap:pretty}
+h1{font-size:clamp(2.5rem,6.6vw,4.9rem);font-weight:800;line-height:1.08;letter-spacing:-.035em}
+h2{font-size:clamp(1.85rem,3.8vw,2.85rem);max-width:17ch;margin:0 auto 40px;text-align:center}
+h3{font-size:1.25rem;margin-bottom:8px}
+p,.mut{color:var(--mut)}
+.g{background:var(--glass);border:1px solid var(--edge);border-radius:28px;backdrop-filter:blur(22px) saturate(170%);-webkit-backdrop-filter:blur(22px) saturate(170%);box-shadow:inset 0 1px 1px var(--edge),inset 0 -12px 30px #8B6BFF14,0 24px 60px -30px #5135DB66;padding:26px}
+.btn{display:inline-block;padding:15px 26px;border-radius:99px;font-weight:600;border:1px solid var(--edge);background:var(--glass);box-shadow:inset 0 1px 2px var(--edge),0 10px 30px -12px #5135DB88;transition:transform .25s}
+.btn:hover{transform:translateY(-3px) scale(1.02)}
+.pri{background:linear-gradient(135deg,#8B6BFF,#5135DB 60%,#3b4fd9);color:#fff}
+header{position:fixed;top:12px;left:0;right:0;z-index:9;padding:0 14px}
+nav{max-width:1120px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:10px 10px 10px 18px;border-radius:20px;position:relative}
+header nav.g{background:color-mix(in srgb,var(--bg) 82%,transparent)}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;letter-spacing:-.02em}
+.logo i{width:30px;height:30px;border-radius:10px;background:linear-gradient(135deg,#8B6BFF,#5135DB);box-shadow:inset 0 2px 4px #fff8}
+.links{display:flex;gap:4px;font-size:15px;font-weight:500}
+.links a{padding:9px 14px;border-radius:12px;transition:background .2s}
+.links a:hover,.links a[aria-current]{background:#8B6BFF24;color:var(--acc)}
+.end{display:flex;gap:8px}
+nav .btn{padding:10px 18px;font-size:14px;border-radius:12px}
+#menu{display:none;width:44px;height:44px;border-radius:12px;border:1px solid #8B6BFF55;background:none;color:inherit;font-size:20px;cursor:pointer}
+#menu:focus-visible{outline:3px solid var(--l)}
+.hero{text-align:center;padding-top:150px}
+.hero>p{font-size:1.2rem;max-width:56ch;margin:24px auto 30px}
+.row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.flow{display:grid;grid-template-columns:1fr 70px 1fr 70px 1fr;align-items:center;margin-top:70px;text-align:left;perspective:1200px}
+.stack{display:grid;gap:14px}
+.chip{padding:14px 18px;border-radius:20px;font-size:14px;animation:float 6s ease-in-out infinite}
+.chip b{display:block}
+.chip:nth-child(2){animation-delay:-2s}.chip:nth-child(3){animation-delay:-4s}
+@keyframes float{50%{transform:translateY(-9px)}}
+.wire{height:2px;background:linear-gradient(90deg,transparent,#8B6BFF,#4f8dff,transparent);background-size:50% 100%;animation:run 1.6s linear infinite}
+@keyframes run{to{background-position:200% 0}}
+.core{text-align:center;transform:rotateX(8deg)}
+.orb{width:120px;height:120px;margin:0 auto 14px;border-radius:50%;background:radial-gradient(circle at 32% 26%,#fff,#b7a5ff 22%,#8B6BFF 45%,#5135DB 75%,#2f5bd8);box-shadow:inset -10px -14px 30px #15162b55,0 20px 60px #8B6BFF99;animation:float 5s ease-in-out infinite}
+.two,.three{display:grid;gap:20px;grid-template-columns:repeat(2,1fr)}
+.three{grid-template-columns:repeat(3,1fr)}
+.bad{background:linear-gradient(160deg,#ff5a6e2e,var(--glass))}
+.good{background:linear-gradient(160deg,#8B6BFF30,#2fd39a2e)}
+ol{list-style:none}
+.path li{position:relative;padding:12px 0 12px 34px}
+.path li:before{content:"✕";position:absolute;left:0;color:#e0415a;font-weight:800}
+.good li:before{content:"✓";color:#14a874}
+.note{text-align:center;font-size:13px;margin-top:18px}
+.art{height:120px;margin-bottom:20px;position:relative;border-radius:20px;background:linear-gradient(135deg,#8B6BFF22,#4f8dff22);overflow:hidden}
+.art i{position:absolute;border-radius:18px;border:1px solid var(--edge);background:linear-gradient(140deg,#fff9,#8B6BFF55);box-shadow:0 12px 24px -8px #5135DB77;display:grid;place-items:center;font-style:normal;font-size:26px;width:64px;height:64px;left:calc(50% - 32px);top:28px;transition:transform .5s}
+.art i:not(:last-child){transform:translate(-52px,8px) rotate(-14deg) scale(.8)}
+.art i:nth-child(2){transform:translate(52px,-6px) rotate(14deg) scale(.8)}
+.art:hover i:last-child{transform:translateY(-8px) scale(1.12)}
+.ind{display:grid;grid-template-columns:1fr 1.25fr;gap:40px;align-items:center}
+.ind+.ind{margin-top:90px}
+.ind ul{margin:20px 0 0 18px}
+.ind li{padding:4px 0}
+.mock{transform:perspective(1100px) rotateY(-9deg) rotateX(4deg);transition:transform .7s}
+.mock:hover{transform:none}
+.item{display:flex;justify-content:space-between;gap:10px;padding:12px 14px;margin-top:10px;border-radius:14px;background:var(--glass);font-size:14px}
+.tag{color:var(--acc);font-weight:700;white-space:nowrap}
+.bars{display:flex;gap:8px;height:90px;align-items:end;margin-top:18px}
+.bars i{flex:1;border-radius:8px;background:linear-gradient(#8B6BFF,#4f8dff55);transform-origin:bottom;animation:grow 3s ease-in-out infinite alternate}
+@keyframes grow{from{transform:scaleY(.55)}}
+.clinic .mock{order:-1;transform:perspective(1100px) rotateY(9deg);border-radius:44px}
+.clinic .mock:hover{transform:none}
+.cal{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:16px;font-size:13px;text-align:center}
+.cal span{padding:14px 2px;border-radius:14px;background:var(--glass)}
+.cal .on{background:linear-gradient(135deg,#8B6BFF,#3b6fd9);color:#fff;animation:float 5s infinite}
+.why{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;text-align:center}
+.why b{display:block;font-size:48px;color:var(--acc)}
+.price{display:flex;flex-direction:column}
+.price strong{font-size:2.3rem;display:block;letter-spacing:-.04em}
+.fee{padding:14px 0;border-bottom:1px solid #8B6BFF44}
+.price ul{list-style:"✓  " inside;margin:18px 0 24px;flex:1}
+.price .btn{text-align:center}
+.rec{border:2px solid var(--l);transform:translateY(-16px)}
+.rec em{align-self:flex-start;font-style:normal;font-size:12px;font-weight:700;background:var(--p);color:#fff;padding:4px 12px;border-radius:99px;margin-bottom:10px}
+.time{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:s;position:relative}
+.time li{counter-increment:s}
+.time li:before{content:counter(s);display:grid;place-items:center;width:48px;height:48px;border-radius:50%;background:linear-gradient(135deg,#8B6BFF,#5135DB);color:#fff;font-weight:700;margin-bottom:18px}
+details{margin:0 auto 12px;max-width:760px;padding:20px 26px;border-radius:22px}
+summary{cursor:pointer;font-weight:600}
+details p{padding-top:12px}
+.final{text-align:center;padding:70px 26px;background:linear-gradient(135deg,#5135DB,#8B6BFF 55%,#4f7fe8);color:#fff}
+.final p{color:#fff;margin:0 auto 28px;max-width:50ch}
+.final .btn{background:#fff;color:#5135DB}
+footer{text-align:center;padding:30px;font-size:13px;color:var(--mut)}
+.js .rv{opacity:0;transform:translateY(34px) scale(.97);transition:.9s cubic-bezier(.2,.8,.2,1)}
+.js .rv.in{opacity:1;transform:none}
+.js .path li{opacity:0;transform:translateX(-14px);transition:.5s}
+.js .in li{opacity:1;transform:none}
+.path li:nth-child(2){transition-delay:.25s!important}.path li:nth-child(3){transition-delay:.5s!important}.path li:nth-child(4){transition-delay:.75s!important}.path li:nth-child(5){transition-delay:1s!important}
+@media(max-width:860px){
+.flow,.two,.three,.ind{grid-template-columns:1fr}
+.flow{text-align:center}
+.wire{width:2px;height:40px;margin:auto;background:linear-gradient(#8B6BFF,#4f8dff)}
+.why,.time{grid-template-columns:repeat(2,1fr)}
+.clinic .mock{order:0}
+.mock,.clinic .mock,.rec{transform:none}
+section{padding-block:64px}}
+@media(prefers-reduced-motion:reduce){*,*:before{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+h1,h2,h3,.logo,.price strong{font-optical-sizing:auto;font-variation-settings:"opsz" 32}
+h1,h2{font-weight:500;letter-spacing:-.045em}
+h1{font-size:clamp(3rem,8.4vw,6.4rem);line-height:1.02}
+h2{font-size:clamp(2.1rem,4.6vw,3.5rem);line-height:1.08}
+h3{font-weight:600}
+h1 em,h2 em{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400;font-size:1.12em;letter-spacing:-.025em}
+.logos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.logos div{display:grid;place-items:center;height:110px;color:var(--mut);font-weight:600}
+.logos img{max-width:100%;max-height:52px}
+dialog{width:min(460px,94vw);max-height:92vh;overflow:auto;margin:auto;padding:28px;border:1px solid #8B6BFF55;border-radius:28px;background:var(--bg);color:var(--ink);box-shadow:0 40px 100px -20px #15162b99}
+dialog::backdrop{background:#15162b80;backdrop-filter:blur(8px)}
+dialog h3{font-size:1.6rem}
+dialog label{display:block;font-size:14px;font-weight:600;margin-top:14px}
+dialog input,dialog select{width:100%;margin-top:5px;padding:12px;border-radius:12px;border:1px solid #8B6BFF66;background:var(--bg);color:inherit;font:inherit;font-size:16px}
+.two-f{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+dialog button{font:inherit;cursor:pointer}
+dialog .btn{width:100%;margin-top:20px}
+dialog .x{float:right;border:0;background:none;color:inherit;font-size:22px}
+#msg,#jmsg{margin-top:12px;font-weight:600}
+@media(max-width:860px){.logos{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:1040px){
+.js #menu{display:block}
+.links{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;padding:12px;border-radius:20px;background:var(--bg);border:1px solid #8B6BFF44;box-shadow:0 20px 40px -20px #5135DB88}
+.links.open{display:flex}
+.links a{padding:13px 14px}
+}
+dialog textarea{width:100%;margin-top:5px;padding:12px;border-radius:12px;border:1px solid #8B6BFF66;background:var(--bg);color:inherit;font:inherit;font-size:16px}
+.join{text-align:center}
+.join h2{margin-bottom:14px}
+.join p{margin-bottom:22px}
+.plulai-icon{display:inline-block;flex-shrink:0;vertical-align:middle;overflow:visible;filter:drop-shadow(0 1px 1px #5135db26)}
+.chip b{display:flex;align-items:center;gap:8px}
+.chip b .plulai-icon{width:23px;height:23px}
+.art i .plulai-icon{width:38px;height:38px}
+.why b .plulai-icon{width:56px;height:56px;margin:0 auto 10px;display:block}
+.plulai-control{width:24px;height:24px;vertical-align:middle}
+dialog .x{display:grid;place-items:center;width:32px;height:32px}
+.path li:before{content:"";top:15px;width:20px;height:20px;background:#e0415a;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22m8%208%2016%2016M24%208%208%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22m8%208%2016%2016M24%208%208%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E") center/contain no-repeat}
+.good li:before{content:"";background:#14a874;-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22m7%2016%206%206L25%2010%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22m7%2016%206%206L25%2010%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E") center/contain no-repeat}
+.price ul{list-style:none}.price li{position:relative;padding-left:25px}
+.price li:before{content:"";position:absolute;left:0;top:5px;width:18px;height:18px;background:var(--acc);-webkit-mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22m7%2016%206%206L25%2010%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E") center/contain no-repeat;mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2032%2032%22%3E%3Cpath%20d%3D%22m7%2016%206%206L25%2010%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.8%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22/%3E%3C/svg%3E") center/contain no-repeat}
+@media(prefers-color-scheme:dark){.plulai-icon{filter:brightness(1.5) saturate(.75)}}
+header{top:10px}
+nav{max-width:940px;padding:6px 6px 6px 14px;border-radius:999px;gap:10px}
+.logo{font-size:17px;gap:8px}.logo-img{width:28px;height:28px}
+.links{gap:2px;font-size:13.5px}.links a{padding:6px 10px;border-radius:999px;white-space:nowrap}
+nav .btn{padding:7px 15px;font-size:13px;border-radius:999px;white-space:nowrap}
+.end{align-items:center}
+#menu{width:36px;height:36px;border-radius:999px}
+@media(max-width:1040px){.links{border-radius:24px}.links a{padding:11px 16px}}
+footer a,.plink{text-decoration:underline;color:inherit}
+footer p{font-size:13px;margin-top:8px}
+.plink{font:inherit;font-size:13px;background:none;border:0;cursor:pointer;padding:0;margin-top:12px}
+#pmodal{width:min(640px,94vw)}
+#pmodal h4{margin:18px 0 4px}
+#pmodal p{font-size:14px}
+.wa{position:fixed;right:18px;bottom:18px;z-index:8;background:#0f7a3d;color:#fff;font-weight:600;font-size:14px;padding:12px 18px;border-radius:999px;box-shadow:0 12px 30px -8px #0009}
+footer{padding-bottom:90px}
+.wa{width:58px;height:58px;padding:0;display:grid;place-items:center}
+.wa svg{width:30px;height:30px}.wa img{width:58px;height:58px;object-fit:contain}
+.wa img+svg{display:none}
+.wa:has(img){background:none;box-shadow:none}
+@media(max-width:860px){
+.flow,.two,.three,.ind{grid-template-columns:minmax(0,1fr)}
+.why,.time{grid-template-columns:repeat(2,minmax(0,1fr))}
+.chip{text-align:left}}
+@media(max-width:600px){
+section{padding:48px 16px}
+.hero{padding-top:104px}
+h1{font-size:clamp(2.4rem,12vw,3.4rem)}
+h2{font-size:clamp(1.8rem,8.4vw,2.4rem);margin-bottom:26px}
+.g{padding:20px;border-radius:22px}
+nav{padding:6px}
+.row .btn{width:100%}
+.time{grid-template-columns:minmax(0,1fr)}
+.why{gap:10px}.why .g{padding:16px 10px}.why h3{font-size:1rem}
+#clients .logos{grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#clients .logos div.g{height:64px;padding:8px;border-radius:14px;font-size:10px;overflow:hidden}
+#clients .logos img{max-height:42px}
+.item{font-size:13px;padding:10px}.tag{white-space:normal;text-align:right}
+.wa{right:12px;bottom:12px;width:50px;height:50px}.wa img{width:50px;height:50px}
+.two-f{grid-template-columns:minmax(0,1fr)}
+dialog{width:94vw;padding:20px}
+}
+.core{transform:none;padding:20px}
+.ai-head h3{margin:0}.ai-head p{font-size:13px;margin-bottom:14px}
+.talk{display:flex;flex-direction:column;gap:8px;text-align:left;font-size:13.5px;line-height:1.4}
+.talk p{max-width:88%;padding:9px 13px;border-radius:16px;transition:opacity .4s,transform .4s}
+.talk .in{align-self:flex-start;background:var(--glass);border:1px solid #8B6BFF44;color:var(--ink);border-bottom-left-radius:4px}
+.talk .out{align-self:flex-end;background:linear-gradient(135deg,#7a5cf5,#5135DB);color:#fff;border-bottom-right-radius:4px}
+.talk .done{align-self:center;background:#14a87426;color:var(--ink);font-weight:700;border:1px solid #14a87466}
+.talk .wait{opacity:0;transform:translateY(8px)}
+.prog{display:flex;gap:6px;margin-top:14px}
+.prog i{flex:1;height:4px;border-radius:9px;background:#8B6BFF33;transition:background .4s}
+.prog i.on{background:#8B6BFF}
+.flow .chip{transition:opacity .4s}.flow .chip.wait{opacity:.35}
+.todo{background:#ffe27a;color:#15162b;border-radius:5px;padding:0 5px;font-size:.9em;font-weight:600}
+nav{max-width:1060px}.ind{margin:0}.price small{font-size:.9rem;letter-spacing:0}
+.hero>p.note{margin:18px auto 0;font-size:14px}header nav.g{padding:6px 6px 6px 14px}.hero h1{font-size:clamp(2.6rem,6.4vw,5.2rem)}.demo-tag{align-self:center;font-size:11px;font-weight:700;color:var(--mut);text-transform:uppercase;letter-spacing:.08em}
+.mbar{display:none}
+@media(max-width:600px){header .end .book{display:none}.end{margin-left:auto}
+.mbar{display:block;position:fixed;left:10px;right:10px;bottom:10px;z-index:8;text-align:center;font-size:14px;padding:13px}
+.wa{bottom:72px!important}footer{padding-bottom:150px}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://www.plulaiconsulting.com/#org", "name": "PlulAI Consulting", "url": "https://www.plulaiconsulting.com/", "logo": "https://www.plulaiconsulting.com/logos/logo.png", "areaServed": "Worldwide", "knowsLanguage": ["en", "ar", "fr"], "contactPoint": {"@type": "ContactPoint", "telephone": "+974-5554-8407", "contactType": "sales"}}, {"@type": "WebSite", "url": "https://www.plulaiconsulting.com/", "name": "PlulAI Consulting", "publisher": {"@id": "https://www.plulaiconsulting.com/#org"}}, {"@type": "Service", "name": "AI Lead Response", "serviceType": "WhatsApp AI for real estate", "provider": {"@id": "https://www.plulaiconsulting.com/#org"}}, {"@type": "Service", "name": "AI Audit", "serviceType": "AI audit for real estate agencies", "provider": {"@id": "https://www.plulaiconsulting.com/#org"}}, {"@type": "Service", "name": "Automation and CRM Integration", "serviceType": "Real estate CRM automation", "provider": {"@id": "https://www.plulaiconsulting.com/#org"}}]}</script>
+<!-- Vercel Web Analytics -->
+<script>window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };</script>
+<script defer src="/_vercel/insights/script.js"></script>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><linearGradient id="G" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F7F4FF" stop-opacity="0.9"/><stop offset="0.48" stop-color="#C3B4FF" stop-opacity="0.47"/><stop offset="1" stop-color="#8B6BFF" stop-opacity="0.42"/></linearGradient><linearGradient id="H" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFF" stop-opacity="0.9"/><stop offset="1" stop-color="#A99BFF" stop-opacity="0.32"/></linearGradient><linearGradient id="S" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9B83FF" stop-opacity="1"/><stop offset="1" stop-color="#5135DB" stop-opacity="1"/></linearGradient><linearGradient id="L" x1="0" y1="0" x2="32" y2="32" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#8061E7" stop-opacity="1"/><stop offset="0.55" stop-color="#5C43CC" stop-opacity="1"/><stop offset="1" stop-color="#503DBA" stop-opacity="1"/></linearGradient></defs></svg>
+<header><nav class="g" aria-label="Main">
+<a class="logo" href="#top"><img src="./logos/logo.png" alt="" class="logo-img" width="28" height="28"><span>PlulAI</span></a>
+<div class="links" id="links"><a href="#services">Services</a><a href="#industries">Real estate</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#about">About</a><a href="#faq">FAQ</a></div>
+<div class="end"><a class="btn pri book" href="#book">Book a free 30-minute lead audit</a><button id="menu" type="button" aria-label="Menu" aria-controls="links" aria-expanded="false"><svg viewBox="0 0 32 32" class="plulai-control" aria-hidden="true"><path d="M6 9h20M6 16h20M6 23h20" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button></div>
+</nav></header>
+<main id="top">
+
+<section class="hero">
+<h1>Turn every property enquiry<br><em>into a booked viewing</em></h1>
+<p>AI automation and AI audits for real estate teams worldwide.</p>
+<div class="row"><a class="btn pri book" href="#book">Book a free 30-minute lead audit</a><a class="btn" href="#services">Explore our services</a></div>
+<p class="note">We work remotely across time zones, in Arabic, English and French.</p>
+<div class="flow" aria-label="Illustration: enquiries flow to an AI assistant, then to your CRM and calendar">
+<div class="stack">
+<div class="g chip"><b><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5h16a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H15l-6.5 4v-4H8a4 4 0 0 1-4-4v-10a4 4 0 0 1 4-4Z" fill="url(#G)"/><path d="M10 12h12M10 17h8" /></g></svg> WhatsApp</b>“Is the 2-bed still available?”</div>
+<div class="g chip"><b><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4.5" y="4.5" width="23" height="23" rx="6.2" fill="url(#G)"/><circle cx="16" cy="16" r="5.5" fill="url(#H)"/><circle cx="23" cy="9" r="1.2" fill="url(#S)" stroke="none"/></g></svg> Instagram</b>“Can I view it this weekend?”</div>
+<div class="g chip"><b><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12" fill="url(#G)"/><path d="M4.5 16h23M7.3 9h17.4M7.3 23h17.4M16 4c-7 7.2-7 16.8 0 24M16 4c7 7.2 7 16.8 0 24" /></g></svg> Website</b>“Please call me about pricing.”</div>
+</div>
+<div class="wire"></div>
+<div class="g core"><div class="ai-head"><h3>AI assistant</h3><p id="status">Booking the appointment</p></div>
+<div class="talk" id="talk">
+<span class="demo-tag">Demo conversation</span>
+<p class="in">Is the 2-bed still available?</p>
+<p class="out">Yes, it is. What’s your budget?</p>
+<p class="in">Around USD 500,000.</p>
+<p class="out">Great. Viewing on Tuesday at 10:30?</p>
+<p class="done">Viewing booked</p>
+</div>
+<div class="prog" id="prog" aria-hidden="true"><i></i><i></i><i></i><i></i></div></div>
+<div class="wire"></div>
+<div class="stack">
+<div class="g chip"><b><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="11.5" fill="url(#G)"/><path d="m10.7 16 3.5 3.6 7.1-7.6" stroke-width="2.6"/></g></svg> Qualified</b>Budget and need captured</div>
+<div class="g chip"><b><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9a3 3 0 0 1 3-3h6l3 3h9a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3Z" fill="url(#H)"/><path d="M4 13h24" /><rect x="9" y="15.5" width="14" height="7.5" rx="2" fill="url(#G)"/><path d="M15 19.3h3" /></g></svg> CRM updated</b>New contact added</div>
+<div class="g chip"><b><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6.5" width="24" height="21" rx="4" fill="url(#G)"/><path d="M4 13h24M10 4v5M22 4v5" /><rect x="9" y="17" width="4" height="4" rx="1" fill="url(#S)" stroke="none"/><rect x="16" y="17" width="4" height="4" rx="1" fill="url(#H)"/><rect x="9" y="23" width="4" height="2" rx="1" fill="url(#H)" stroke="none"/><rect x="16" y="23" width="4" height="2" rx="1" fill="url(#H)" stroke="none"/></g></svg> Booked</b>Tuesday, 10:30</div>
+</div>
+</div>
+</section>
+
+<section>
+<h2>How many business opportunities are you losing <em>every day?</em></h2>
+<div class="two">
+<div class="g bad path rv"><h3>Without PlulAI</h3><ol><li>A customer sends an enquiry</li><li>Nobody responds immediately</li><li>Employees collect details by hand</li><li>The potential customer moves on</li><li>Time and opportunity are lost</li></ol></div>
+<div class="g good path rv"><h3>With PlulAI</h3><ol><li>An automated reply goes out</li><li>The customer is qualified</li><li>Details are collected automatically</li><li>The appointment is booked</li><li>Your employee is notified</li></ol></div>
+</div>
+<p class="note">Illustrative scenarios. Results depend on your business and setup.</p>
+</section>
+
+<section id="services">
+<h2>Real estate AI automation <em>services</em></h2>
+<div class="three">
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5h16a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H15l-6.5 4v-4H8a4 4 0 0 1-4-4v-10a4 4 0 0 1 4-4Z" fill="url(#G)"/><path d="M10 12h12M10 17h8" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l5-6h14l5 6-12 16Z" fill="url(#G)"/><path d="M4 11h24M9 5l7 22 7-22M9 5l7 6 7-6" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22l6.5-7 4.3 3.5 8-10.5V26H8Z" fill="url(#G)" stroke="none"/><path d="M5 6v20h22M21 8h5.8v5.8" /><path d="M8 22l6.5-7 4.3 3.5 8-10.5" stroke-width="2.6"/></g></svg></i></div><h3>AI Lead Response</h3><p><b>WhatsApp AI for real estate</b></p><p>WhatsApp, Instagram and website enquiries, qualification, property matching, viewing booking, follow-ups and handover to an agent.</p></article>
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5h16a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H15l-6.5 4v-4H8a4 4 0 0 1-4-4v-10a4 4 0 0 1 4-4Z" fill="url(#G)"/><path d="M10 12h12M10 17h8" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l5-6h14l5 6-12 16Z" fill="url(#G)"/><path d="M4 11h24M9 5l7 22 7-22M9 5l7 6 7-6" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22l6.5-7 4.3 3.5 8-10.5V26H8Z" fill="url(#G)" stroke="none"/><path d="M5 6v20h22M21 8h5.8v5.8" /><path d="M8 22l6.5-7 4.3 3.5 8-10.5" stroke-width="2.6"/></g></svg></i></div><h3>AI Sales Agents</h3><p>Convert more enquiries into qualified customers.</p></article>
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6.5" width="24" height="21" rx="4" fill="url(#G)"/><path d="M4 13h24M10 4v5M22 4v5" /><rect x="9" y="17" width="4" height="4" rx="1" fill="url(#S)" stroke="none"/><rect x="16" y="17" width="4" height="4" rx="1" fill="url(#H)"/><rect x="9" y="23" width="4" height="2" rx="1" fill="url(#H)" stroke="none"/><rect x="16" y="23" width="4" height="2" rx="1" fill="url(#H)" stroke="none"/></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13a7 7 0 0 1 14 0v5.2l3 4.5H6l3-4.5Z" fill="url(#G)"/><path d="M13 25a3 3 0 0 0 6 0M16 4v2M5 9 3 12M27 9l2 3" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22v-3a10 10 0 0 1 20 0v3Z" fill="url(#G)"/><rect x="4" y="22" width="24" height="4" rx="2" fill="url(#H)"/><path d="M16 7v2M13 6h6M9 19a7 7 0 0 1 4-6" /></g></svg></i></div><h3>AI Receptionists</h3><p>Automate enquiries, bookings and reminders.</p></article>
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h10l6 6v15a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3Z" fill="url(#G)"/><path d="M19 4v6h6M11 15h9M11 20h9M11 24h6" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="22" height="22" rx="5" fill="url(#G)"/><path d="m10.2 16 4 4 7.5-8" stroke-width="2.6"/></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m13 4 6 0 1 3.2 2.5 1.5 3.3-.8 3 5.2-2.3 2.4v3l2.3 2.3-3 5.2-3.3-.8-2.5 1.5-1 3.2h-6l-1-3.2-2.5-1.5-3.3.8-3-5.2 2.3-2.3v-3l-2.3-2.4 3-5.2 3.3.8L12 7.2Z" fill="url(#G)"/><circle cx="16" cy="17" r="4.7" fill="url(#H)"/></g></svg></i></div><h3>Business Automation</h3><p>Reduce repetitive operational work.</p></article>
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="26" height="18" rx="4" fill="url(#G)"/><path d="M8 12h2m4 0h2m4 0h2m4 0h.1M8 16h2m4 0h2m4 0h2m4 0h.1M9 20h14" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5v22h23" /><rect x="9" y="15" width="4" height="9" rx="1.2" fill="url(#G)"/><rect x="16" y="10" width="4" height="14" rx="1.2" fill="url(#G)"/><rect x="23" y="5" width="4" height="19" rx="1.2" fill="url(#G)"/></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 5c1.7 7 4 9.3 11 11-7 1.7-9.3 4-11 11-1.7-7-4-9.3-11-11 7-1.7 9.3-4 11-11Z" fill="url(#G)"/><path d="M24.5 3v7M21 6.5h7M7 23v5M4.5 25.5h5" /></g></svg></i></div><h3>AI Business Assistants</h3><p>Manage business operations in plain language.</p></article>
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12" fill="url(#G)"/><path d="m21.5 10.5-3.5 8-7.5 3 3.2-8Z" fill="url(#H)"/><path d="m13.7 13.5 4.3 5M16 4v2M28 16h-2M16 28v-2M4 16h2" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 22v-1.5c0-3-3-4.5-3-8.7a9.5 9.5 0 0 1 19 0c0 4.2-3 5.7-3 8.7V22Z" fill="url(#G)"/><path d="M10.5 22h11M11.5 25h9M14 28h4M16 22v-8m-3-3 3 3 3-3" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="13" r="8.5" fill="url(#G)"/><path d="m19.3 19.3 7.7 7.7" stroke-width="3.1"/><path d="M8.5 13a4.5 4.5 0 0 1 4.5-4.5" /></g></svg></i></div><h3>AI Audit</h3><p><b>For real estate agencies</b></p><p>A review of response times, lost leads and CRM workflow, with a written action plan. The free 30-minute call is an introduction. Full audit: <span class="todo">[USD amount or free]</span>.</p></article>
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 5.5h16a4 4 0 0 1 4 4v10a4 4 0 0 1-4 4H15l-6.5 4v-4H8a4 4 0 0 1-4-4v-10a4 4 0 0 1 4-4Z" fill="url(#G)"/><path d="M10 12h12M10 17h8" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11l5-6h14l5 6-12 16Z" fill="url(#G)"/><path d="M4 11h24M9 5l7 22 7-22M9 5l7 6 7-6" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 22l6.5-7 4.3 3.5 8-10.5V26H8Z" fill="url(#G)" stroke="none"/><path d="M5 6v20h22M21 8h5.8v5.8" /><path d="M8 22l6.5-7 4.3 3.5 8-10.5" stroke-width="2.6"/></g></svg></i></div><h3>AI Sales Agents</h3><p>Convert more enquiries into qualified customers.</p></article>
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="6.5" width="24" height="21" rx="4" fill="url(#G)"/><path d="M4 13h24M10 4v5M22 4v5" /><rect x="9" y="17" width="4" height="4" rx="1" fill="url(#S)" stroke="none"/><rect x="16" y="17" width="4" height="4" rx="1" fill="url(#H)"/><rect x="9" y="23" width="4" height="2" rx="1" fill="url(#H)" stroke="none"/><rect x="16" y="23" width="4" height="2" rx="1" fill="url(#H)" stroke="none"/></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 13a7 7 0 0 1 14 0v5.2l3 4.5H6l3-4.5Z" fill="url(#G)"/><path d="M13 25a3 3 0 0 0 6 0M16 4v2M5 9 3 12M27 9l2 3" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 22v-3a10 10 0 0 1 20 0v3Z" fill="url(#G)"/><rect x="4" y="22" width="24" height="4" rx="2" fill="url(#H)"/><path d="M16 7v2M13 6h6M9 19a7 7 0 0 1 4-6" /></g></svg></i></div><h3>AI Receptionists</h3><p>Automate enquiries, bookings and reminders.</p></article>
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4h10l6 6v15a3 3 0 0 1-3 3H9a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3Z" fill="url(#G)"/><path d="M19 4v6h6M11 15h9M11 20h9M11 24h6" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="5" width="22" height="22" rx="5" fill="url(#G)"/><path d="m10.2 16 4 4 7.5-8" stroke-width="2.6"/></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m13 4 6 0 1 3.2 2.5 1.5 3.3-.8 3 5.2-2.3 2.4v3l2.3 2.3-3 5.2-3.3-.8-2.5 1.5-1 3.2h-6l-1-3.2-2.5-1.5-3.3.8-3-5.2 2.3-2.3v-3l-2.3-2.4 3-5.2 3.3.8L12 7.2Z" fill="url(#G)"/><circle cx="16" cy="17" r="4.7" fill="url(#H)"/></g></svg></i></div><h3>Business Automation</h3><p>Reduce repetitive operational work.</p></article>
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="26" height="18" rx="4" fill="url(#G)"/><path d="M8 12h2m4 0h2m4 0h2m4 0h.1M8 16h2m4 0h2m4 0h2m4 0h.1M9 20h14" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 5v22h23" /><rect x="9" y="15" width="4" height="9" rx="1.2" fill="url(#G)"/><rect x="16" y="10" width="4" height="14" rx="1.2" fill="url(#G)"/><rect x="23" y="5" width="4" height="19" rx="1.2" fill="url(#G)"/></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15.5 5c1.7 7 4 9.3 11 11-7 1.7-9.3 4-11 11-1.7-7-4-9.3-11-11 7-1.7 9.3-4 11-11Z" fill="url(#G)"/><path d="M24.5 3v7M21 6.5h7M7 23v5M4.5 25.5h5" /></g></svg></i></div><h3>AI Business Assistants</h3><p>Manage business operations in plain language.</p></article>
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12" fill="url(#G)"/><path d="m21.5 10.5-3.5 8-7.5 3 3.2-8Z" fill="url(#H)"/><path d="m13.7 13.5 4.3 5M16 4v2M28 16h-2M16 28v-2M4 16h2" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.5 22v-1.5c0-3-3-4.5-3-8.7a9.5 9.5 0 0 1 19 0c0 4.2-3 5.7-3 8.7V22Z" fill="url(#G)"/><path d="M10.5 22h11M11.5 25h9M14 28h4M16 22v-8m-3-3 3 3 3-3" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="13" cy="13" r="8.5" fill="url(#G)"/><path d="m19.3 19.3 7.7 7.7" stroke-width="3.1"/><path d="M8.5 13a4.5 4.5 0 0 1 4.5-4.5" /></g></svg></i></div><h3>AI Consulting &amp; Auditing</h3><p>Discover where AI can deliver measurable value.</p></article>
+<article class="g rv"><div class="art"><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9a3 3 0 0 1 3-3h6l3 3h9a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3Z" fill="url(#H)"/><path d="M4 13h24" /><rect x="9" y="15.5" width="14" height="7.5" rx="2" fill="url(#G)"/><path d="M15 19.3h3" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="7" width="24" height="18" rx="4" fill="url(#G)"/><path d="m5 9 11 9L27 9M5.5 23 12 17M26.5 23 20 17" /></g></svg></i><i><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M13.4 8.6l2.5-2.5a6 6 0 1 1 8.5 8.5l-4 4a6 6 0 0 1-8.5 0" stroke-width="3.1"/><path d="m18.6 23.4-2.5 2.5a6 6 0 0 1-8.5-8.5l4-4a6 6 0 0 1 8.5 0" stroke-width="3.1"/></g></svg></i></div><h3>Automation and CRM Integration</h3><p>Connect your lead sources and CRM. Systems: <span class="todo">[list only tested systems]</span>.</p></article>
+</div>
+</section>
+
+<section id="industries">
+<div class="ind">
+<div><h3>For brokerages, property managers and developers</h3><h2 style="text-align:left;margin:0">More qualified leads. <em>More property viewings.</em></h2>
+<ul><li>Automated lead qualification</li><li>Intelligent property matching</li><li>Appointment scheduling</li><li>Automated follow-ups</li><li>Personalized business workspace</li></ul></div>
+<div class="g mock rv"><b>Lead pipeline</b> <span class="mut">(demo data)</span>
+<div class="item">Buyer, 2-bed apartment<span class="tag">Viewing booked</span></div>
+<div class="item">Tenant, family villa<span class="tag">3 matches</span></div>
+<div class="item">Investor enquiry<span class="tag">Follow-up due</span></div>
+<div class="bars"><i></i><i style="height:65%;animation-delay:-1s"></i><i style="height:80%;animation-delay:-2s"></i><i style="height:50%"></i><i style="height:90%;animation-delay:-1.5s"></i></div></div>
+</div>
+</section>
+
+<section>
+<h2>Why <em>PlulAI?</em></h2>
+<div class="why">
+<div class="g rv"><b><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 10 6 5 5-3 7 8v6H8Z" fill="url(#G)" stroke="none"/><path d="M5 5v21h22M20 20h6v-6" /><path d="m8 10 6 5 5-3 7 8" stroke-width="2.6"/></g></svg></b><h3>Reduce operational costs</h3></div>
+<div class="g rv"><b><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12" fill="url(#G)"/><path d="M16 8v8l6 3" stroke-width="2.4"/><path d="M16 5.5v1M26.5 16h-1M16 26.5v-1M5.5 16h1" /></g></svg></b><h3>Recover your team’s time</h3></div>
+<div class="g rv"><b><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="12" fill="url(#G)"/><circle cx="16" cy="16" r="7" fill="url(#H)"/><circle cx="16" cy="16" r="2" fill="url(#S)" stroke="none"/><path d="M16 3v4M29 16h-4" /></g></svg></b><h3>Capture more opportunities</h3></div>
+<div class="g rv"><b><svg viewBox="0 0 32 32" class="plulai-icon" aria-hidden="true"><g fill="none" stroke="url(#L)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="5" width="24" height="22" rx="4" fill="url(#G)"/><path d="M4 11h24M13 11v16" /><rect x="16" y="14" width="9" height="4" rx="1.1" fill="url(#H)"/><rect x="16" y="21" width="9" height="3" rx="1" fill="url(#H)"/><circle cx="8" cy="8" r="0.7" fill="url(#S)" stroke="none"/><circle cx="11" cy="8" r="0.7" fill="url(#S)" stroke="none"/></g></svg></b><h3>Manage everything in one place</h3></div>
+</div>
+</section>
+
+<section id="pricing">
+<h2>Clear setup fee. <em>Clear monthly fee.</em></h2>
+<div class="three">
+<div class="g price rv"><h3>Essential</h3><div class="fee">One-time setup<strong><small>USD</small> $412</strong></div><div class="fee">Then every month<strong><small>USD</small> $82</strong></div>
+<ul><li>One communication channel</li><li>AI customer assistant</li><li>Personalized dashboard</li><li>CRM and calendar</li><li>Basic automation</li></ul><a class="btn book" href="#book">Discuss Essential</a></div>
+<div class="g price rec"><em>Recommended</em><h3>Professional</h3><div class="fee">One-time setup<strong><small>USD</small> $687</strong></div><div class="fee">Then every month<strong><small>USD</small> $165</strong></div>
+<ul><li>WhatsApp, Instagram and website</li><li>Customer-facing AI agent</li><li>Internal AI business assistant</li><li>Personalized dashboard</li><li>CRM and calendar</li><li>Automation and analytics</li></ul><a class="btn pri book" href="#book">Discuss Professional</a></div>
+<div class="g price rv"><h3>Business</h3><div class="fee">One-time setup from<strong><small>USD</small> $1,374</strong></div><div class="fee">Then every month from<strong><small>USD</small> $274</strong></div>
+<ul><li>Advanced automations</li><li>Multiple branches</li><li>Custom integrations</li><li>Multiple AI agents</li><li>Priority support</li></ul><a class="btn book" href="#book">Discuss Business</a></div>
+</div>
+<p class="note">Usage limits: <span class="todo">[numbers per plan]</span>. Go-live time: <span class="todo">[days]</span>. Contract length: <span class="todo">[term]</span>. Cancellation: <span class="todo">[terms]</span>.</p>
+<p class="note">Each plan has usage limits (such as conversation volume), set out in your written quote. Third-party charges, including WhatsApp messaging, AI usage, SMS or software subscriptions, may be billed in addition.</p>
+</section>
+
+<section id="how">
+<h2>How AI lead response <em>is set up</em></h2>
+<ol class="time">
+<li class="g rv"><h3>Discovery</h3><p>You show us where time and enquiries slip away.</p></li>
+<li class="g rv"><h3>Personalization</h3><p>We shape the assistant around your services and rules.</p></li>
+<li class="g rv"><h3>Launch</h3><p>You test it, approve it, and we switch it on.</p></li>
+<li class="g rv"><h3>Ongoing optimization</h3><p>We review how it performs and refine it.</p></li>
+</ol>
+</section>
+
+<section id="faq">
+<h2>Before <em>you book</em></h2>
+<details class="g"><summary>What is WhatsApp AI for real estate?</summary><p>An assistant that replies to property enquiries on WhatsApp, asks about budget, location and timing, arranges viewings and hands the conversation to an agent when needed.</p></details>
+<details class="g"><summary>How does AI qualify property leads?</summary><p>It asks the questions your agents would ask, such as budget, property type, area and move date, and records the answers for your team.</p></details>
+<details class="g"><summary>What does a real estate AI audit cover?</summary><p>Response times, lost leads and your CRM workflow, followed by a written action plan.</p></details>
+<details class="g"><summary>Will AI replace my staff?</summary><p>It is meant to take repetitive work off their plate. Your team still handles judgment, relationships and anything sensitive.</p></details>
+<details class="g"><summary>Do I need to change my current tools?</summary><p>Not necessarily. We check what you use during discovery and tell you what can be connected.</p></details>
+<details class="g"><summary>What if the AI cannot answer?</summary><p>We set handover rules so the conversation goes to a member of your team.</p></details>
+<details class="g"><summary>How is customer data handled?</summary><p>Before building, we agree with you what is collected, where it is stored and who can access it.</p></details>
+<details class="g"><summary>Are there costs beyond the plan?</summary><p>There can be third-party usage charges. We list the expected ones in your quote before you commit.</p></details>
+<details class="g"><summary>Which CRMs do you connect to?</summary><p><span class="todo">[list the CRMs you have connected]</span></p></details>
+<details class="g"><summary>Which languages do you support?</summary><p>Our team works in Arabic, English and French. AI assistant languages: <span class="todo">[tested languages]</span>.</p></details>
+<details class="g"><summary>How long does setup take?</summary><p>Typical go-live time: <span class="todo">[days]</span>.</p></details>
+<details class="g"><summary>How do I cancel?</summary><p>Contract length: <span class="todo">[term]</span>. Cancellation: <span class="todo">[terms]</span>.</p></details>
+</section>
+
+<section id="about">
+<h2>About <em>PlulAI</em></h2>
+<div class="g join rv"><p><span class="todo">[founder photo]</span></p><h3><span class="todo">[founder name]</span></h3><p><span class="todo">[experience]</span></p>
+<p><span class="todo">[registered company name]</span> · Registration <span class="todo">[number]</span> · <span class="todo">[office location]</span></p></div>
+</section>
+
+<section id="book">
+<div class="g final rv"><h2>Stop losing opportunities. <em>Start working smarter.</em></h2>
+<p>Let’s discover how AI can make your business more profitable, efficient, and easier to manage.</p>
+<a class="btn book" href="#book">Book a free 30-minute lead audit</a></div>
+</section>
+</main>
+<footer>PlulAI Consulting. AI consulting and automation, working with businesses worldwide.
+<p><span class="todo">[name@plulaiconsulting.com]</span> · <a href="https://wa.me/97455548407" target="_blank" rel="noopener">WhatsApp +974 5554 8407</a> · <button class="plink privacy-open" type="button">Privacy Policy</button></p></footer>
+<a class="btn pri book mbar" href="#book">Book a free 30-minute lead audit</a>
+<a class="wa" href="https://wa.me/97455548407" target="_blank" rel="noopener" aria-label="Chat on WhatsApp" title="Chat on WhatsApp"><img src="logos/whatsapp.png" alt="" onerror="this.remove()"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M7 6h18a3 3 0 0 1 3 3v11a3 3 0 0 1-3 3H14l-7 5v-5a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/></svg></a>
+<dialog id="pmodal" aria-labelledby="pt">
+<button class="x" id="pclose" type="button" aria-label="Close"><svg viewBox="0 0 32 32" class="plulai-control" aria-hidden="true"><path d="m8 8 16 16M24 8 8 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+<h3 id="pt">Privacy Policy</h3>
+<p><span class="todo">[DRAFT: needs legal review]</span></p>
+<p>Last updated: 28 December 2026</p>
+<h4>Who we are</h4><p>PlulAI Consulting is responsible for the information collected through this website. Contact us at <span class="todo">[name@plulaiconsulting.com]</span> or on WhatsApp at +974 5554 8407.</p><h4>What we collect</h4><p>When you book a call: the details you enter, such as your name, email, phone number, chosen time and time zone. When we run a service for a client: their enquirers’ names, contact details, messages, property preferences and viewing times, on the client’s instructions. When you contact us by email or WhatsApp: your contact details and messages.</p><h4>Why we use it</h4><p>To arrange and hold calls, answer enquiries, prepare proposals. We use it because you asked us to respond, to take steps before an agreement, or with your consent. We do not sell your information.</p><h4>Services we rely on</h4><p>Bookings are handled by Cal.com. Forms are delivered to our inbox by FormSubmit. Email is provided by <span class="todo">[email provider]</span>, providers for client lead data are <span class="todo">[list]</span>, messaging by WhatsApp, and fonts are loaded from Google Fonts. These providers process data under their own policies, possibly outside your country, and may use cookies or receive technical data such as your IP address.</p><h4>Storage and access</h4><p>Data is stored in <span class="todo">[countries and hosts]</span> and can be accessed by <span class="todo">[people or roles]</span>. We use Vercel Web Analytics to measure page visits and button clicks without third-party cookies.</p><h4>How long we keep it</h4><p>We keep enquiries for up to 12 months after our last contact, unless a longer period is needed for a client agreement or required by law.</p><h4>Your rights</h4><p>Depending on where you live, you can ask to see, correct, delete or receive a copy of your information, object to its use or withdraw consent. Contact us using the details above. You may also complain to your local data protection authority.</p><h4>Security and changes</h4><p>We limit access to your information, though no online service is completely secure. We will post any changes to this policy here.</p>
+</dialog>
+<dialog id="modal" aria-labelledby="mt">
+<button class="x" id="close" type="button" aria-label="Close"><svg viewBox="0 0 32 32" class="plulai-control" aria-hidden="true"><path d="m8 8 16 16M24 8 8 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></button>
+<h3 id="mt">Book a free 30-minute lead audit</h3>
+<p>30 minutes. Pick a time that suits you.</p>
+<form id="form">
+<label>Name<input name="name" required autocomplete="name"></label>
+<label>WhatsApp number<input name="phone" type="tel" required autocomplete="tel" placeholder="+ country code and number"></label>
+<label>Business type<select name="business"><option>Real estate agency</option><option>Private clinic</option><option>Other</option></select></label>
+<div class="two-f">
+<label>Date<input name="date" type="date" required></label>
+<label>Your local time<input name="time" type="time" required></label>
+</div>
+<input type="hidden" name="plan"><input type="hidden" name="timezone">
+<button class="btn pri" id="send">Request my call</button>
+<p id="msg" role="status"></p>
+</form>
+<button class="plink privacy-open" type="button">How we use your details</button>
+</dialog>
+<script>
+// ===== Fill in these two =====
+const SCHEDULER_URL = "https://cal.com/zouari-med-kg0evv/30min"; // your booking link
+const FORMS_EMAIL = "";   // where job applications (and backup booking requests) go
+// =============================
+
+const $ = id => document.getElementById(id);
+
+// Sends a form to your email without leaving the page
+function connectForm(form, status, button, success, offline) {
+  form.addEventListener("submit", async e => {
+    e.preventDefault();
+    if (!FORMS_EMAIL) { status.textContent = offline; return; }
+    button.disabled = true; status.textContent = "Sending…";
+    try {
+      const r = await fetch("https://formsubmit.co/ajax/" + FORMS_EMAIL, {
+        method: "POST", headers: { Accept: "application/json" }, body: new FormData(form)
+      });
+      const data = await r.json();
+      if (!r.ok || String(data.success) !== "true") throw new Error();
+      form.reset(); status.textContent = success;
+    } catch {
+      status.textContent = "That didn’t send. Please try again.";
+      button.disabled = false;
+    }
+  });
+}
+
+function closeOnBackdrop(dialog) {
+  dialog.addEventListener("click", e => { if (e.target === dialog) dialog.close(); });
+}
+
+// Booking popup
+const modal = $("modal"), form = $("form");
+let calendar;
+connectForm(form, $("msg"), $("send"), "Request sent. We’ll confirm your time on WhatsApp.",
+  "Online booking isn’t connected yet. Your request was not sent.");
+
+if (SCHEDULER_URL) {
+  calendar = document.createElement("iframe");
+  calendar.title = "Choose a time for your call";
+  calendar.style.cssText = "width:100%;height:min(640px,70vh);border:0;border-radius:16px;margin-top:12px";
+  form.replaceWith(calendar);
+  modal.style.width = "min(900px,96vw)";
+}
+
+document.querySelectorAll(".book").forEach(a => a.addEventListener("click", e => {
+  e.preventDefault();
+  if (calendar) {
+    if (!calendar.getAttribute("src")) calendar.src = SCHEDULER_URL;
+  } else {
+    form.reset(); $("msg").textContent = ""; $("send").disabled = false;
+    const card = a.closest(".price");
+    form.plan.value = card ? card.querySelector("h3").textContent : "";
+    form.timezone.value = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    form.date.min = new Date().toLocaleDateString("en-CA");
+  }
+  modal.showModal();
+}));
+$("close").onclick = () => modal.close();
+closeOnBackdrop(modal);
+
+// Scroll reveal
+if ("IntersectionObserver" in window) {
+  document.documentElement.classList.add("js");
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); }
+  }), { threshold: .15 });
+  document.querySelectorAll(".rv").forEach(el => io.observe(el));
+}
+
+// Hero status text
+const steps = ["Replying to the enquiry", "Qualifying the customer", "Updating the CRM", "Booking the appointment"];
+let step = 0;
+// Each step reveals its message and lights up the matching result card
+function showStep(n) {
+  $("status").textContent = steps[n];
+  [...$("talk").querySelectorAll("p")].forEach((el, k) => el.classList.toggle("wait", [0, 0, 1, 2, 3][k] > n));
+  [...$("prog").children].forEach((el, k) => el.classList.toggle("on", k <= n));
+  document.querySelectorAll(".flow .stack:last-child .chip").forEach((el, k) => el.classList.toggle("wait", k >= n));
+}
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) showStep(3);
+else { showStep(0); setInterval(() => showStep(step = (step + 1) % steps.length), 2200); }
+
+// Mobile menu (keeps your own icons)
+const menu = $("menu"), links = $("links");
+const openIcon = menu.innerHTML, closeIcon = $("close").innerHTML;
+function setMenu(open) {
+  links.classList.toggle("open", open);
+  menu.setAttribute("aria-expanded", open);
+  menu.innerHTML = open ? closeIcon : openIcon;
+}
+menu.onclick = () => setMenu(!links.classList.contains("open"));
+links.onclick = e => { if (e.target.closest("a")) setMenu(false); };
+document.addEventListener("keydown", e => { if (e.key === "Escape") setMenu(false); });
+
+// Highlight the section being read
+addEventListener("scroll", () => {
+  links.querySelectorAll("a").forEach(a => {
+    const r = document.querySelector(a.hash).getBoundingClientRect();
+    r.top < innerHeight / 2 && r.bottom > innerHeight / 2 ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current");
+  });
+}, { passive: true });
+
+// Privacy policy popup (also opens from a link ending in #privacy)
+const pmodal = $("pmodal");
+document.querySelectorAll(".privacy-open").forEach(b => b.onclick = () => pmodal.showModal());
+$("pclose").onclick = () => pmodal.close();
+closeOnBackdrop(pmodal);
+if (location.hash === "#privacy") pmodal.showModal();
+
+// Vercel custom events (shown only on Pro and Enterprise plans)
+const track = name => window.va && va("event", { name });
+document.querySelectorAll(".book").forEach(a => a.addEventListener("click", () => track("booking_open")));
+document.querySelectorAll('a[href^="https://wa.me"]').forEach(a => a.addEventListener("click", () => track("whatsapp_click")));
+</script>
+</body>
+</html>
